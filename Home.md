@@ -3,6 +3,7 @@ Dock-X is a user-friendly software that serves as a comprehensive management and
 
 # New to Dock-X?
 * [Installation](https://github.com/damncode12/Dock-X/wiki/Installation)
+* [FAQ](https://github.com/damncode12/Dock-X/wiki/FAQ)
 
 # Seeking for help?
 * [Configuration](https://github.com/damncode12/Dock-X/wiki/Configuration)
