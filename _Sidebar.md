@@ -1,2 +1,3 @@
 **Wiki**
 * [Home]()
+* [Installation]()
