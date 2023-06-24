@@ -1,3 +1,3 @@
 **Wiki**
 * [Home]()
-* [Installation]()
+* [Installation](https://github.com/damncode12/Dock-X/wiki/Installation)
